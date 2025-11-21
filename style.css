@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Stack Sans Headline", sans-serif;
+    color: white;
+    background-color: black;
+    transition: transform 0.5s ease-in-out;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+
+header {
+    width: 100%;
+    padding: 2.5rem;
+    position: fixed;
+    font-size: 15pt;
+}
+
+header ul{
+    display: flex;
+    flex-direction: row;
+    gap: 15rem;
+    list-style: none;
+    justify-content: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    transition: 0.5s ease-in-out;
+}
+
+header ul a:hover {
+   color: rgb(172, 182, 190);
+}
+
+section {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.boas_vindas {
+    margin-top: 8rem;
+    font-size: 19pt;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+}
+
+.boas_vindas h1, .boas_vindas p{
+    animation: slideIn 0.5s ease-in-out forwards;
+}
+
+.boas_vindas p {
+    text-align: justify;
+    
+}
+
+.foto {
+    display: flex;
+    justify-content: center;
+}
+
+.foto p {
+    width: 50%;
+}
+
+.foto img {
+    width: 30%;
+    border-radius: 100%;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.sobre_mim {
+     margin-top: 8rem;
+    font-size: 19pt;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+}
+
+.sobre_mim p {
+    text-align: justify;
+    width: 70%;
+    line-height: 1.5;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 60vh;
+}
+
+.carreira {
+    margin-top: 8rem;
+    font-size: 19pt;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+    
+}
+
+.carreira p {
+    text-align: justify;
+    width: 70%;
+    line-height: 1.5;
+}
+
+.projeto {
+    margin-top: 8rem;
+    font-size: 19pt;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 800px;
+}
+
+.projeto li {
+    text-align: justify;
+    width: 70%;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.projeto a {
+    color: white;
+    text-decoration: none;
+    transition: 0.5s ease-in-out;
+}
+
+.projeto a:hover {
+    color: rgb(141, 149, 149);
+}
+
+.projeto ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
