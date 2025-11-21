@@ -134,7 +134,7 @@ canvas {
     line-height: 1.5;
 }
 
-.projeto {
+#projeto {
     margin-top: 8rem;
     font-size: 19pt;
     display: flex;
@@ -143,7 +143,7 @@ canvas {
     height: 800px;
 }
 
-.projeto li {
+#projeto li {
     text-align: justify;
     width: 70%;
     line-height: 1.5;
@@ -152,17 +152,17 @@ canvas {
     gap: 0.5rem;
 }
 
-.projeto a {
+#projeto a {
     color: white;
     text-decoration: none;
     transition: 0.5s ease-in-out;
 }
 
-.projeto a:hover {
+#projeto a:hover {
     color: rgb(141, 149, 149);
 }
 
-.projeto ul {
+#projeto ul {
     display: flex;
     flex-direction: column;
     gap: 4rem;
